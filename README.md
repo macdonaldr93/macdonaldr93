@@ -7,3 +7,19 @@ Most of my day-to-day work lives in private org repos or company-managed account
 **Open source**
 - **[OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries/pull/1932)** - Contributed defensive guidance on MFA OTP handling and storage.
 - **Shopify** - Earlier contributions to open-source theme tooling (Slate, Theme Kit).
+
+```text
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣶⢾⣿⣿⠿⠟⠳⠶⣦
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣄⣹⡏⠋⠉⠁⠀⠀⠀⠀⠙⢄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⢹⡇⠀⡬⠉⠓⢄⠀⠀⠀⠀⠀⠀⠠⢄⠱⡄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢀⣡⣄⡁⠀⠀⢀⡇⠀⠀⠀⠀⠀⠀⠘⠀⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡠⠛⠉⠁⠈⠑⠒⠴⠚⠀⠀⠀⠀⠀⢀⠀⠀⢀⠇
+⠀⠀⠀⠀⠀⠀⢀⠼⢿⣏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠲⢿⡀
+⠀⢀⣀⣀⣀⣴⠿⣦⡈⢻⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠳⣤⡀
+⣰⠏⠉⠉⠙⢷⡦⠈⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣷⡿⣴⣠⣀⠀⠀⠀⣿
+⠙⠶⣆⠤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣘⣧⠀⠈⠉⠉⠱⠤⠛⠋
+⠀⠀⠈⠳⣄⠀⠀⠀⢠⣦⣿⣤⣀⣀⠀⠀⠀⠀⠀⢀⣤⣬⣻⡏
+⠀⠀⠀⠀⠈⠓⠒⠒⠋⢀⣼⡋⣻⠞⠉⠻⣧⠠⠒⠒⠒⠻⣿⠁
+⠀⠀⠀⠀⠀⠀⠀⣠⣴⣏⢙⠟⠉⠀⠀⠀⢻⡄⠀⣀⠀⢀⣹⠂
+⠀⠀⠀⠀⠀⠀⠸⣿⣿⡿⠋⠀⠀⠀⠀⠀⠈⠳⣄⣀⡴⠋
+```
