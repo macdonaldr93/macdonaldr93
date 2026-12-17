@@ -8,4 +8,4 @@ Most of my day-to-day work lives in private org repos or company-managed account
 - **[OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries/pull/1932)** — Contributed defensive guidance on MFA OTP handling and storage.
 - **Shopify** — Earlier contributions to open-source theme tooling (Slate, Theme Kit).
 
-[LinkedIn](https://www.linkedin.com/in/ryan-thomas-macdonald/) · [ryanmacdonald.ca](https://ryanmacdonald.ca) · [hi@ryanmacdonald.ca](mailto:hi@ryanmacdonald.ca)
+[LinkedIn](https://www.linkedin.com/in/ryan-thomas-macdonald/) · [ryanmacdonald.ca](https://ryanmacdonald.ca)
